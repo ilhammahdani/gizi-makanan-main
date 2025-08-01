@@ -1,0 +1,19 @@
+[
+  {"Nama_Makanan": "Apel", "Kalori": 52, "Protein": 0.3, "Lemak": 0.2, "Lemak_Jenuh": 0.03, "Karbohidrat": 14, "Gula": 10, "Serat": 2.4},
+  {"Nama_Makanan": "Nasi Putih", "Kalori": 175, "Protein": 3, "Lemak": 0.4, "Lemak_Jenuh": 0.1, "Karbohidrat": 38, "Gula": 0, "Serat": 0.5},
+  {"Nama_Makanan": "Tempe Goreng", "Kalori": 200, "Protein": 10, "Lemak": 12, "Lemak_Jenuh": 2, "Karbohidrat": 10, "Gula": 1, "Serat": 2},
+  {"Nama_Makanan": "Tahu Goreng", "Kalori": 150, "Protein": 8, "Lemak": 10, "Lemak_Jenuh": 1.5, "Karbohidrat": 5, "Gula": 0.5, "Serat": 1},
+  {"Nama_Makanan": "Ayam Bakar", "Kalori": 250, "Protein": 30, "Lemak": 10, "Lemak_Jenuh": 2, "Karbohidrat": 2, "Gula": 0, "Serat": 0},
+  {"Nama_Makanan": "Ikan Goreng", "Kalori": 210, "Protein": 25, "Lemak": 12, "Lemak_Jenuh": 2, "Karbohidrat": 0, "Gula": 0, "Serat": 0},
+  {"Nama_Makanan": "Sayur Bayam", "Kalori": 40, "Protein": 3, "Lemak": 0.2, "Lemak_Jenuh": 0.05, "Karbohidrat": 7, "Gula": 1, "Serat": 3},
+  {"Nama_Makanan": "Sayur Sop", "Kalori": 60, "Protein": 2, "Lemak": 2, "Lemak_Jenuh": 0.5, "Karbohidrat": 8, "Gula": 1, "Serat": 2},
+  {"Nama_Makanan": "Bakso Sapi", "Kalori": 120, "Protein": 8, "Lemak": 6, "Lemak_Jenuh": 2, "Karbohidrat": 6, "Gula": 1, "Serat": 0},
+  {"Nama_Makanan": "Mie Goreng", "Kalori": 350, "Protein": 7, "Lemak": 15, "Lemak_Jenuh": 3, "Karbohidrat": 50, "Gula": 4, "Serat": 2},
+  {"Nama_Makanan": "Telur Rebus", "Kalori": 77, "Protein": 6, "Lemak": 5, "Lemak_Jenuh": 1.6, "Karbohidrat": 1, "Gula": 0, "Serat": 0},
+  {"Nama_Makanan": "Kentang Goreng", "Kalori": 312, "Protein": 3, "Lemak": 15, "Lemak_Jenuh": 3, "Karbohidrat": 40, "Gula": 0.5, "Serat": 3},
+  {"Nama_Makanan": "Roti Tawar", "Kalori": 120, "Protein": 4, "Lemak": 1.5, "Lemak_Jenuh": 0.3, "Karbohidrat": 20, "Gula": 3, "Serat": 1},
+  {"Nama_Makanan": "Pisang", "Kalori": 89, "Protein": 1, "Lemak": 0.3, "Lemak_Jenuh": 0.1, "Karbohidrat": 23, "Gula": 12, "Serat": 2.6},
+  {"Nama_Makanan": "Jus Jeruk", "Kalori": 45, "Protein": 0.7, "Lemak": 0.2, "Lemak_Jenuh": 0.05, "Karbohidrat": 11, "Gula": 8, "Serat": 0.5},
+  {"Nama_Makanan": "Teh Manis", "Kalori": 90, "Protein": 0, "Lemak": 0, "Lemak_Jenuh": 0, "Karbohidrat": 22, "Gula": 20, "Serat": 0},
+  {"Nama_Makanan": "Es Krim", "Kalori": 210, "Protein": 3, "Lemak": 11, "Lemak_Jenuh": 6, "Karbohidrat": 26, "Gula": 20, "Serat": 0.5}
+]
